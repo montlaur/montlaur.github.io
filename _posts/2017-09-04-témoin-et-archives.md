@@ -15,7 +15,7 @@ Enfant, je le regardai peindre, ça ne le gênait pas. Je me mettais quand même
 
 <img src="/photos/wordpress/DSC01091-244x300.jpg" alt="DSC01091">
 
-En cliquant sur cette photo, vous pouvez voir la construction géométrique (ici, le rectangle d'harmonie).
+Vous pouvez voir la construction géométrique (ici, le rectangle d'harmonie).
 
 Puis l'application de la peinture au couteau dans chacune de ces zones.
 
@@ -40,8 +40,6 @@ Celle-ci pliée de telle façon que la zone Ranville Amfreville Bavent soit rapi
 
 <img src="/photos/wordpress/carte-juin-44b.jpg" alt="carte juin 44b">
 
-
-
 Et celles-là de la région du débarquement de Flessingue (1er novembre 1944) :
 
 <img src="/photos/wordpress/20170904_185926-244x300.jpg" alt="20170904_185926">
@@ -57,7 +55,9 @@ Alors ces cartes devaient être dans son barda qu'il porte sur cette photo :
 
 <img src="/photos/wordpress/Buskenstraat-300x300.jpg" alt="Buskenstraat">
 
-<img src="/photos/wordpress/Daily-Sketch-nov-8-1944-214x300.jpg" alt="Daily Sketch nov 8 1944">
+![](/photos/wordpress/daily-sketch-nov-8-1944-p.jpg)
+
+
 
 Cette photo a été prise à Flessingue sur Buskenstraat avant le 8 novembre 1944 puisqu'elle fut publiée dans le Daily Sketch le 8 et vue ce jour là par ma mère en Angleterre qui fut (un peu) rassurée sur la santé de son mari !
 
