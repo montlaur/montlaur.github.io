@@ -2,7 +2,7 @@
 layout: post
 active-item: blog
 picture: /photos/wordpress/GdM11_39.jpg
-date: 2026-12-07T20:44:40.766Z
+date: 2010-04-10T19:47:26.007Z
 title: Les voyages forment la jeunesse
 auteur: Michael
 category: Guerre
