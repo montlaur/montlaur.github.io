@@ -9,4 +9,4 @@ category: Guerre
 ---
 Parcours mai-juin 1940
 
-![](/photos/wordpress/parcours-mai-juin-401-300x273.jpg)
+![](/photos/wordpress/parcours-mai-juin-40.jpg)
